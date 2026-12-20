@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="sparkTitle">
+  <title id="sparkTitle">Spark</title>
+
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10182E"/>
-      <stop offset="55%" stop-color="#0B2A3A"/>
-      <stop offset="100%" stop-color="#0B7A84"/>
+    <linearGradient id="sparkTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131D36"/>
+      <stop offset=".55" stop-color="#0B1B2A"/>
+      <stop offset="1" stop-color="#0A2E38"/>
     </linearGradient>
-    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4FD8EB"/>
-      <stop offset="100%" stop-color="#7CE38B"/>
+
+    <linearGradient id="sparkInk" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#6EE9F8"/>
+      <stop offset="1" stop-color="#86EFA0"/>
     </linearGradient>
-    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E8FBFF"/>
-      <stop offset="100%" stop-color="#B8F2E0"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
-      <stop offset="0%" stop-color="#4FD8EB" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#4FD8EB" stop-opacity="0"/>
-    </radialGradient>
+
+    <clipPath id="sparkClip">
+      <rect x="2" y="2" width="96" height="96" rx="24"/>
+    </clipPath>
   </defs>
 
-  <!-- 圆角方形背景（深夜桌面蓝 → 青） -->
-  <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#bgGrad)"/>
-  <!-- 内部光晕 -->
-  <circle cx="50" cy="44" r="34" fill="url(#glow)"/>
+  <!-- 磁贴底色 -->
+  <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#sparkTile)"/>
+
+  <!-- 顶部窗条：呼应站点「窗口」语言，小尺寸下退化为顶部高光 -->
+  <g clip-path="url(#sparkClip)">
+    <rect x="2" y="2" width="96" height="13" fill="#9FE9FF" fill-opacity=".06"/>
+    <rect x="2" y="14.4" width="96" height=".9" fill="#4FD8EB" fill-opacity=".32"/>
+  </g>
+
+  <!-- 字母 S -->
+  <path transform="translate(50 56.5) scale(.95) translate(-50 -50)"
+        d="M67 32C67 23 60 19 50 19C39 19 31 25 31 34C31 43 40 48 50 51C60 54 69 59 69 68C69 77 61 81 50 81C39 81 31 77 31 68"
+        fill="none" stroke="url(#sparkInk)" stroke-width="10.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
   <!-- 细描边（玻璃质感） -->
-  <rect x="2" y="2" width="96" height="96" rx="24" fill="none" stroke="#4FD8EB" stroke-opacity="0.28" stroke-width="1.5"/>
-
-  <!-- 闪电主体（Spark 火花） -->
-  <path d="M55 14 L27 55 L44 55 L36 86 L73 42 L53 42 Z" fill="url(#boltGrad)"/>
-  <!-- 闪电核心高光 -->
-  <path d="M51 22 L34 50 L44 50 L39 70 L58 46 L49 46 Z" fill="url(#coreGrad)" opacity="0.85"/>
-
-  <!-- 飞溅火花粒子 -->
-  <circle cx="80" cy="26" r="3.2" fill="#7CE38B"/>
-  <circle cx="22" cy="22" r="2.2" fill="#4FD8EB"/>
-  <circle cx="78" cy="70" r="2" fill="#4FD8EB" opacity="0.8"/>
-  <circle cx="28" cy="78" r="1.6" fill="#7CE38B" opacity="0.75"/>
+  <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="23.25"
+        fill="none" stroke="#4FD8EB" stroke-opacity=".22" stroke-width="1.5"/>
 </svg>

@@ -566,16 +566,18 @@ main > section {
     height: 11px;
     border-radius: 50%;
     display: block;
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    transition: filter 0.3s ease;
 }
 
 .dot-r { background: #FF5F57; }
 .dot-y { background: #FEBC2E; }
 .dot-g { background: #28C840; }
 
-.window-bar:hover .dot-r { box-shadow: 0 0 8px #FF5F57; transform: scale(1.15); }
-.window-bar:hover .dot-y { box-shadow: 0 0 8px #FEBC2E; transform: scale(1.15); }
-.window-bar:hover .dot-g { box-shadow: 0 0 8px #28C840; transform: scale(1.15); }
+.window-bar:hover .dot-r,
+.window-bar:hover .dot-y,
+.window-bar:hover .dot-g {
+    filter: brightness(1.12);
+}
 
 .window-title {
     font-family: var(--font-body);
@@ -2740,18 +2742,12 @@ main.has-focus section:not(.window-focused) {
 }
 
 main.has-focus section.window-focused .window {
-    box-shadow: 0 24px 70px var(--shadow-glow, rgba(4, 8, 18, 0.45));
+    box-shadow: var(--shadow-lg);
     border-color: var(--accent);
 }
 
 main.has-focus section.window-focused .window-bar {
     background: linear-gradient(180deg, var(--accent-soft), rgba(255, 255, 255, 0.02));
-}
-
-main.has-focus section.window-focused .window-bar .dot-r,
-main.has-focus section.window-focused .window-bar .dot-y,
-main.has-focus section.window-focused .window-bar .dot-g {
-    box-shadow: 0 0 8px currentColor;
 }
 
 /* ---- 窗口折叠/展开 ---- */

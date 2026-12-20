@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Spark 图标候选总览</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Noto Sans SC', system-ui, sans-serif; }
+  h2 { margin:0; font-size:13px; letter-spacing:.16em; padding:14px 28px 0; opacity:.6; }
+  .row { display:flex; align-items:center; gap:28px; padding:14px 28px; }
+  .dark { background:#0A0F1E; }
+  .light { background:#E9EEF7; }
+  .dark h2, .dark .tag { color:#E9EFFF; }
+  .light h2, .light .tag { color:#16203B; }
+  .cell { display:flex; align-items:center; gap:18px; }
+  .tag { font-size:12px; letter-spacing:.04em; width:170px; flex:0 0 170px; }
+  .tag b { font-size:13px; }
+  .tag span { display:block; font-size:10.5px; opacity:.6; margin-top:2px; }
+  .cur { outline:2px dashed rgba(126,231,160,.9); outline-offset:6px; border-radius:26px; }
+  .wrap { position:relative; width:44px; height:44px; }
+  .wrap .glow { position:absolute; inset:-4px; border-radius:16px;
+    background: radial-gradient(circle, rgba(79,216,235,.34), transparent 70%); filter: blur(10px); }
+  .wrap svg { position:relative; z-index:1; border-radius:12px; box-shadow:0 4px 14px rgba(79,216,235,.28); }
+  .note { padding:12px 28px 26px; font-size:11.5px; line-height:1.7; opacity:.62; }
+  .dark .note { color:#E9EFFF; }
+</style>
+</head>
+<body>
+
+<div class="dark"><h2>暗色主题</h2></div>
+
+<div class="row dark">
+  <div class="tag"><b>0 · 原版闪电</b><span>当前官网在用的</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#OLD"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#OLD"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#OLD"/></svg>
+  </div>
+</div>
+
+<div class="row dark">
+  <div class="tag"><b>F · 纯 S</b><span>最干净，无任何附加</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#F"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#F"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#F"/></svg>
+  </div>
+</div>
+
+<div class="row dark">
+  <div class="tag"><b>D · 圆头 + 腰裂</b><span>腰部一道短断口</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#D2"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#D2"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#D2"/></svg>
+  </div>
+</div>
+
+<div class="row dark">
+  <div class="tag"><b>H · 腰裂 + 火花点</b><span>断口中心一颗亮点</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#H"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#H"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#H"/></svg>
+  </div>
+</div>
+
+<div class="row dark">
+  <div class="tag"><b>G · 纯 S + 霓虹</b><span>S 自带青绿光晕</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#G"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#G"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#G"/></svg>
+  </div>
+</div>
+
+<div class="row dark">
+  <div class="tag"><b>M · 窗条 + 纯 S</b><span>✅ 已写入（推荐）</span></div>
+  <div class="cell cur">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#M"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#M"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#M"/></svg>
+  </div>
+</div>
+
+<div class="row dark">
+  <div class="tag"><b>N · 极简</b><span>无窗条、无发光</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#N"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#N"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#N"/></svg>
+  </div>
+</div>
+
+<div class="row dark">
+  <div class="tag"><b>页头实景</b><span>44px + 站点光晕动画</span></div>
+  <div class="cell">
+    <div class="wrap"><div class="glow"></div><svg width="44" height="44" viewBox="0 0 100 100"><use href="#M"/></svg></div>
+    <div class="wrap"><div class="glow"></div><svg width="44" height="44" viewBox="0 0 100 100"><use href="#N"/></svg></div>
+    <div class="wrap"><div class="glow"></div><svg width="44" height="44" viewBox="0 0 100 100"><use href="#G"/></svg></div>
+    <div class="wrap"><div class="glow"></div><svg width="44" height="44" viewBox="0 0 100 100"><use href="#OLD"/></svg></div>
+  </div>
+</div>
+
+<div class="light"><h2>亮色主题</h2></div>
+
+<div class="row light">
+  <div class="tag"><b>0 · 原版闪电</b><span>当前官网在用的</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#OLD"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#OLD"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#OLD"/></svg>
+  </div>
+</div>
+
+<div class="row light">
+  <div class="tag"><b>F · 纯 S</b><span>最干净，无任何附加</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#F"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#F"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#F"/></svg>
+  </div>
+</div>
+
+<div class="row light">
+  <div class="tag"><b>D · 圆头 + 腰裂</b><span>腰部一道短断口</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#D2"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#D2"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#D2"/></svg>
+  </div>
+</div>
+
+<div class="row light">
+  <div class="tag"><b>H · 腰裂 + 火花点</b><span>断口中心一颗亮点</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#H"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#H"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#H"/></svg>
+  </div>
+</div>
+
+<div class="row light">
+  <div class="tag"><b>G · 纯 S + 霓虹</b><span>S 自带青绿光晕</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#G"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#G"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#G"/></svg>
+  </div>
+</div>
+
+<div class="row light">
+  <div class="tag"><b>M · 窗条 + 纯 S</b><span>✅ 已写入（推荐）</span></div>
+  <div class="cell cur">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#M"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#M"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#M"/></svg>
+  </div>
+</div>
+
+<div class="row light">
+  <div class="tag"><b>N · 极简</b><span>无窗条、无发光</span></div>
+  <div class="cell">
+    <svg width="120" height="120" viewBox="0 0 100 100"><use href="#N"/></svg>
+    <svg width="44" height="44" viewBox="0 0 100 100"><use href="#N"/></svg>
+    <svg width="30" height="30" viewBox="0 0 100 100"><use href="#N"/></svg>
+  </div>
+</div>
+
+<div class="note dark">每组从左到右：120px（社交图/商店图）、44px（页头实际大小）、30px（页脚实际大小）。</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131D36"/>
+      <stop offset=".55" stop-color="#0B1B2A"/>
+      <stop offset="1" stop-color="#0A2E38"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#6EE9F8"/>
+      <stop offset="1" stop-color="#86EFA0"/>
+    </linearGradient>
+    <linearGradient id="oldBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10182E"/><stop offset=".55" stop-color="#0B2A3A"/><stop offset="1" stop-color="#0B7A84"/>
+    </linearGradient>
+    <linearGradient id="oldBolt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4FD8EB"/><stop offset="1" stop-color="#7CE38B"/>
+    </linearGradient>
+    <radialGradient id="oldGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#4FD8EB" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#4FD8EB" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="halo" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <clipPath id="clipTile"><rect x="2" y="2" width="96" height="96" rx="24"/></clipPath>
+    <mask id="mSlit">
+      <rect width="100" height="100" fill="#fff"/>
+      <rect x="37" y="47.9" width="26" height="5.2" fill="#000" transform="rotate(-73 50 51)"/>
+    </mask>
+    <path id="spath" d="M67 32C67 23 60 19 50 19C39 19 31 25 31 34C31 43 40 48 50 51C60 54 69 59 69 68C69 77 61 81 50 81C39 81 31 77 31 68"/>
+  </defs>
+</svg>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="OLD" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#oldBg)"/>
+      <circle cx="50" cy="44" r="34" fill="url(#oldGlow)"/>
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="none" stroke="#4FD8EB" stroke-opacity=".28" stroke-width="1.5"/>
+      <path d="M55 14 L27 55 L44 55 L36 86 L73 42 L53 42 Z" fill="url(#oldBolt)"/>
+      <path d="M51 22 L34 50 L44 50 L39 70 L58 46 L49 46 Z" fill="#E8FBFF" opacity=".85"/>
+      <circle cx="80" cy="26" r="3.2" fill="#7CE38B"/>
+      <circle cx="22" cy="22" r="2.2" fill="#4FD8EB"/>
+      <circle cx="78" cy="70" r="2" fill="#4FD8EB" opacity=".8"/>
+      <circle cx="28" cy="78" r="1.6" fill="#7CE38B" opacity=".75"/>
+    </symbol>
+
+    <symbol id="F" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#tile)"/>
+      <use href="#spath" fill="none" stroke="url(#ink)" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="23.25" fill="none" stroke="#4FD8EB" stroke-opacity=".22" stroke-width="1.5"/>
+    </symbol>
+
+    <symbol id="D2" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#tile)"/>
+      <use href="#spath" fill="none" stroke="url(#ink)" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round" mask="url(#mSlit)"/>
+      <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="23.25" fill="none" stroke="#4FD8EB" stroke-opacity=".22" stroke-width="1.5"/>
+    </symbol>
+
+    <symbol id="H" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#tile)"/>
+      <use href="#spath" fill="none" stroke="url(#ink)" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round" mask="url(#mSlit)"/>
+      <circle cx="50" cy="51" r="2.4" fill="#EAFDFF"/>
+      <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="23.25" fill="none" stroke="#4FD8EB" stroke-opacity=".22" stroke-width="1.5"/>
+    </symbol>
+
+    <symbol id="G" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#tile)"/>
+      <use href="#spath" fill="none" stroke="#4FD8EB" stroke-opacity=".5" stroke-width="14" stroke-linecap="round" filter="url(#halo)"/>
+      <use href="#spath" fill="none" stroke="url(#ink)" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="23.25" fill="none" stroke="#4FD8EB" stroke-opacity=".22" stroke-width="1.5"/>
+    </symbol>
+
+    <symbol id="M" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#tile)"/>
+      <g clip-path="url(#clipTile)">
+        <rect x="2" y="2" width="96" height="13" fill="#9FE9FF" fill-opacity=".06"/>
+        <rect x="2" y="14.4" width="96" height=".9" fill="#4FD8EB" fill-opacity=".32"/>
+      </g>
+      <path transform="translate(50 56.5) scale(.95) translate(-50 -50)" d="M67 32C67 23 60 19 50 19C39 19 31 25 31 34C31 43 40 48 50 51C60 54 69 59 69 68C69 77 61 81 50 81C39 81 31 77 31 68"
+            fill="none" stroke="url(#ink)" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="23.25" fill="none" stroke="#4FD8EB" stroke-opacity=".22" stroke-width="1.5"/>
+    </symbol>
+
+    <symbol id="N" viewBox="0 0 100 100">
+      <rect x="2" y="2" width="96" height="96" rx="24" fill="url(#tile)"/>
+      <use href="#spath" fill="none" stroke="url(#ink)" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="23.25" fill="none" stroke="#4FD8EB" stroke-opacity=".22" stroke-width="1.5"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="dark"><h2>网络搜索 · 「S」设计参考图（Bing 图片实时抓取，35 张）</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px;padding:0 28px 30px">
+  <img src="https://ts2.mm.bing.net/th?id=OIP.Obek0W8LOLWo95_aa2R8cAHaMR&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.Yg-GrayQePrU-aDk7HlcygHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.nUtR7-J_6HcktRo7TTrDsQHaE-&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.9cDmZ38SvMwbImK6D-0OAAHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.nSyVSYxJFFgvkFx0nxhm2gHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.kQxrbgdJt0pHWxJ4gZOunQHaKd&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.T7glvqIMlFidpgaLsXEjggHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.1NIuLN5mrLs8Ydj0b6rCmAHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.5gaHHjrMQHxE8e3gTQBeTAAAAA&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.lhlc0qsGJzkk-XFB5SWsjAHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.NOux4xTFKCKL_RgGlGloCgHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts2.mm.bing.net/th?id=OIP.8zEeBj4P3ViVJ19WuepMrgHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.UhrUCzwKwIxAGrhp1D4z0wHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.r2ykkiJ4gN4KmJuXNEuxWQHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.eJF5Zin5ahamxOZZdFW-PAHaIZ&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts2.mm.bing.net/th?id=OIP.UJDWEcpyQfquYrONjGyVkwHaG9&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.dVItMYB9B46rOwfIPiOSHQHaLH&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.AzON6vwMBkHKJPcyG_fP7wHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.DgEY9jIMfYmjj85_oD_miAHaIq&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.lAjuaCxeArx4moRKxf4KGgHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.KeMC_PWp9ynX9cJ-DTKyjAHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.lfdq5hxEf_eihzKMBhqHAQHaEJ&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.TfOlNn_2M_52JbvIxiXKLgAAAA&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.kGV2CZ_vjg-dJdEqOVXjVwHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.ssYTyLsvUPZ6EoLnSZpFEgHaHZ&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts2.mm.bing.net/th?id=OIP.wK-Fk9jOpZfpsOgv-IuX8gHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.HwIwewNLIyj2TAYcCRX9PAHaFj&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts1.mm.bing.net/th?id=OIP.TSOvhFRrUml1o8Zxw2omYwHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.q3V6GcJjjSomXMyQLPKlwgHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.zcHDxEuK1posSRKgNeIQ0QHaHy&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts4.mm.bing.net/th?id=OIP.Wu-NyDnkhJNfNZh6zlDRGQHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.rFr4f_RO5hrT7TbkvlD3GgHaHa&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.gCn18XtnIFnOBwp5I0D8GwAAAA&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts2.mm.bing.net/th?id=OIP.dooxWWTNoYOCbPmYdwV0UQHaKb&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+  <img src="https://ts3.mm.bing.net/th?id=OIP.o6yni8kMgBVMikyD0ilNvQAAAA&pid=15.1" loading="lazy" style="width:100%;height:132px;object-fit:cover;border-radius:10px;background:#fff">
+</div>
+
+</body>
+</html>

@@ -135,14 +135,14 @@
     /* ========== 2. Hero · 霓虹启动窗口（签名元素） ========== */
     body main section.hero-section .window,
     body main.has-focus section.hero-section .window {
-        transition: transform 0.5s var(--ease-out), box-shadow 0.5s var(--ease-out), border-color 0.4s ease;
+        transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out), border-color 0.4s ease;
     }
 
     body main section.hero-section .window:hover,
     body main.has-focus section.hero-section .window:hover {
-        transform: translateY(-5px);
-        box-shadow: var(--shadow-lg), 0 0 34px var(--neon-glow);
-        border-color: var(--neon);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+        border-color: var(--line-strong);
     }
 
     .hero-title {
@@ -260,12 +260,8 @@
     }
 
     .window:hover {
-        border-color: var(--neon);
-        box-shadow: var(--shadow-lg), 0 0 26px var(--neon-glow);
-    }
-
-    .window-bar:hover {
-        background: linear-gradient(180deg, var(--neon-glow), transparent);
+        border-color: var(--line-strong);
+        box-shadow: var(--shadow-lg);
     }
 
     .section-icon {
